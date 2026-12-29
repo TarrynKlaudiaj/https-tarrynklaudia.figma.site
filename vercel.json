@@ -10,7 +10,7 @@
     { "source": "/work/brand-marketing", "destination": "/work/brand-marketing/akwaaba", "permanent": true },
     { "source": "/work/marketing-social-media", "destination": "/marketing", "permanent": true },
     { "source": "/work/music-app/:any", "destination": "/app-development", "permanent": true },
-    { "source": "/assets/Tarryn_Klaudia_CV_2026-rrz--cBL.pdf", "destination": "/about", "permanent": false }
+    { "source": "/assets/Tarryn_Klaudia_CV_2026-rrz--cBL.pdf", "destination": "/Tarryn-Klaudia-CV.pdf", "permanent": true }
   ],
   "headers": [
     { "source": "/(img|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
