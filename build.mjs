@@ -103,7 +103,7 @@ await at('/', async () => {
   const w1 = ['86534f', '424d88', 'cc2c9a', '59d5eb', '7a98b6', '83a181', 'da00d6', '4b01a8', 'c13e3d', 'b2f349', '534e89'];
   const w2 = ['ea702b', 'd66d24', 'a2a3c1', 'c6d2ad', '334596', '250ec7', '129af4', '7c297a', '950e1b', '43e956', 'a3db7c'];
   const row = l => all(l, k => pic(k, alt[k], '340px'));
-  const rows = [['albums', 'Album artworks', 'Eight covers for electronic music releases, made for print and streaming.', '44255c'], ['flyers', 'Event flyers', 'Eight club and hotel flyers from 2021 and 2022.', 'fly7'], ['social', 'Social campaigns', 'A garden centre and a financial planner, each with a feed of its own.', 'ed4c15'], ['print', 'Print and editorial', 'Catalogues, presentations and stationery that went to the printer.', '904349'], ['game', '2D game level', 'HUD, sprites and environment art for a playable Unity prototype.', '']];
+  const rows = [['albums', 'Album artworks', 'Eight covers for electronic music releases, made for print and streaming.', '44255c'], ['flyers', 'Event flyers', 'Eight club and hotel flyers from 2021 and 2022.', 'fly7'], ['social', 'Social campaigns', 'A garden centre and a financial planner, each with a feed of its own.', 'ed4c15'], ['print', 'Print and editorial', 'Catalogues, presentations and stationery that went to the printer.', '904349'], ['game', '2D game level', 'HUD, sprites and environment art for a playable Unity prototype.', 'game-level']];
   await page('/', {
     title: 'Tarryn Klaudia – Senior brand, UI/UX and multimedia designer, Durban',
     desc: 'Senior brand, UI/UX and multimedia designer in Durban, South Africa, and founder of DARE Agency. Case studies, 64 posters, work history and CV.',
